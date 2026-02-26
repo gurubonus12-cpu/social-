@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PromoConnect | Premium IG Creator Network</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+        :root {
+            --ig-gradient: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            --dark-bg: #121212;
+            --card-bg: #ffffff;
+        }
+        
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        /* Modern Glass Navigation */
+        .navbar-glass {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Split Hero Section */
+        .hero-section {
+            padding: 120px 0 80px;
+            background: #fff;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-text-gradient {
+            background: var(--ig-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-badge {
+            background: rgba(220, 39, 67, 0.1);
+            color: #dc2743;
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        /* Stats & Brands Strip */
+        .stats-strip {
+            background: var(--dark-bg);
+            color: white;
+            padding: 40px 0;
+        }
+
+        /* Category Pills */
+        .category-pill {
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 30px;
+            padding: 10px 20px;
+            color: #555;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+            margin: 5px;
+            font-weight: 500;
+        }
+        .category-pill:hover, .category-pill.active {
+            background: var(--ig-gradient);
+            color: white;
+            border-color: transparent;
+        }
+
+        /* Upgraded Offer Cards */
+        .offer-card {
+            border: none;
+            border-radius: 16px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+            overflow: hidden;
+            background: var(--card-bg);
+            position: relative;
+        }
+        .offer-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .card-ribbon {
+            position: absolute;
+            top: 15px;
+            right: -35px;
+            background: #28a745;
+            color: white;
+            padding: 5px 40px;
+            transform: rotate(45deg);
+            font-size: 12px;
+            font-weight: bold;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+        .ig-gradient-bg {
+            background: var(--ig-gradient);
+            color: white;
+        }
+
+        /* FAQ Accordion */
+        .accordion-button:not(.collapsed) {
+            background-color: rgba(220, 39, 67, 0.1);
+            color: #dc2743;
+            box-shadow: inset 0 -1px 0 rgba(0,0,0,.125);
+        }
+
+        /* Footer */
+        .footer-modern {
+            background: var(--dark-bg);
+            color: #a0a0a0;
+            padding: 80px 0 40px;
+        }
+        .footer-modern h5 {
+            color: white;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        .footer-link {
+            color: #a0a0a0;
+            text-decoration: none;
+            transition: color 0.3s;
+            display: block;
+            margin-bottom: 10px;
+        }
+        .footer-link:hover {
+            color: #dc2743;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light navbar-glass fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-dark" href="#">
+                <i class="fa fa-instagram text-danger fs-4 me-2"></i> PromoConnect <span class="text-muted fw-normal">Pro</span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#features">Features</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#niches">Niches</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#offers">Campaigns</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#faq">FAQ</a></li>
+                </ul>
+                <div class="d-flex">
+                    <a href="#apply" class="btn btn-outline-dark rounded-pill px-4 me-2 fw-bold">Login</a>
+                    <a href="#apply" class="btn btn-dark rounded-pill px-4 ig-gradient-bg border-0 fw-bold">Join Network</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-75">
+                <div class="col-lg-6 mb-5 mb-lg-0 pe-lg-5">
+                    <div class="hero-badge"><i class="fa fa-bolt"></i> Over 500+ Active Campaigns</div>
+                    <h1 class="display-3 fw-bold mb-4">Turn Your <span class="hero-text-gradient">Audience</span> Into Income.</h1>
+                    <p class="lead text-muted mb-5">Access high-paying brand deals tailored to your specific niche. From tech and trading to lifestyle and culture, monetize your Reels and Stories instantly.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#offers" class="btn btn-dark btn-lg rounded-pill px-5 shadow-lg"><i class="fa fa-rocket me-2"></i> Browse Offers</a>
+                        <a href="#how-it-works" class="btn btn-light btn-lg rounded-pill px-4 border"><i class="fa fa-play-circle me-2"></i> How it Works</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <div class="card shadow-lg border-0 rounded-4 mx-auto" style="max-width: 400px; background: #fff;">
+                        <div class="card-header bg-white border-bottom-0 pt-4 pb-0">
+                            <h5 class="text-start text-muted fw-bold"><i class="fa fa-instagram text-danger"></i> @YourCreatorHandle</h5>
+                        </div>
+                        <div class="card-body p-4 text-start">
+                            <p class="text-muted mb-1">Pending Payouts</p>
+                            <h2 class="display-5 fw-bold text-success mb-4">$3,450.00</h2>
+                            
+                            <div class="d-flex align-items-center justify-content-between p-3 bg-light rounded-3 mb-3">
+                                <div>
+                                    <h6 class="mb-0 fw-bold">Solana Project Reel</h6>
+                                    <small class="text-muted">Approved & Posted</small>
+                                </div>
+                                <span class="badge bg-success rounded-pill px-3 py-2">+$850</span>
+                            </div>
+                            
+                            <div class="d-flex align-items-center justify-content-between p-3 bg-light rounded-3 mb-3">
+                                <div>
+                                    <h6 class="mb-0 fw-bold">Web Dev Tool Story</h6>
+                                    <small class="text-muted">Pending Review</small>
+                                </div>
+                                <span class="badge bg-warning text-dark rounded-pill px-3 py-2">+$400</span>
+                            </div>
+
+                            <div class="d-flex align-items-center justify-content-between p-3 bg-light rounded-3">
+                                <div>
+                                    <h6 class="mb-0 fw-bold">Culture & Lifestyle Carousel</h6>
+                                    <small class="text-muted">Approved</small>
+                                </div>
+                                <span class="badge bg-success rounded-pill px-3 py-2">+$250</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-strip text-center">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3 col-6">
+                    <h2 class="fw-bold mb-0">10k+</h2>
+                    <p class="text-muted">Active Creators</p>
+                </div>
+                <div class="col-md-3 col-6">
+                    <h2 class="fw-bold mb-0">$2M+</h2>
+                    <p class="text-muted">Paid Out in 2026</p>
+                </div>
+                <div class="col-md-3 col-6">
+                    <h2 class="fw-bold mb-0">500+</h2>
+                    <p class="text-muted">Brand Partners</p>
+                </div>
+                <div class="col-md-3 col-6">
+                    <h2 class="fw-bold mb-0">24hr</h2>
+                    <p class="text-muted">Average Payout Time</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="niches" class="py-5 bg-white border-bottom">
+        <div class="container text-center py-4">
+            <h3 class="fw-bold mb-4">Find Campaigns in Your Niche</h3>
+            <div class="d-flex flex-wrap justify-content-center gap-2">
+                <a href="#" class="category-pill active"><i class="fa fa-fire"></i> All Categories</a>
+                <a href="#" class="category-pill"><i class="fa fa-bitcoin"></i> Crypto & Web3</a>
+                <a href="#" class="category-pill"><i class="fa fa-line-chart"></i> Forex & Trading</a>
+                <a href="#" class="category-pill"><i class="fa fa-code"></i> SaaS & Web Dev</a>
+                <a href="#" class="category-pill"><i class="fa fa-globe"></i> Culture & Travel</a>
+                <a href="#" class="category-pill"><i class="fa fa-gamepad"></i> Gaming</a>
+                <a href="#" class="category-pill"><i class="fa fa-shopping-bag"></i> Fashion & Lifestyle</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="offers" class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="d-flex justify-content-between align-items-end mb-5">
+                <div>
+                    <h2 class="fw-bold mb-0">Premium Opportunities</h2>
+                    <p class="text-muted mt-2">Latest hand-picked brand deals available to claim.</p>
+                </div>
+                <button class="btn btn-outline-dark rounded-pill d-none d-md-block"><i class="fa fa-filter"></i> Filter</button>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card offer-card h-100 p-4">
+                        <div class="card-ribbon">HOT</div>
+                        <div class="mb-3 d-flex justify-content-between align-items-center">
+                            <span class="badge bg-dark rounded-pill"><i class="fa fa-instagram"></i> Reel</span>
+                            <span class="text-muted small"><i class="fa fa-bitcoin text-warning"></i> Crypto Niche</span>
+                        </div>
+                        <h5 class="fw-bold">Solana Meme Coin Launch</h5>
+                        <h4 class="text-success fw-bold mb-3">$800 - $1,500</h4>
+                        <p class="text-muted small mb-4">Looking for crypto/finance pages (50k+ followers) to do an engaging breakdown Reel of our new high-speed SPL token presale.</p>
+                        <a href="#apply" class="btn btn-dark w-100 rounded-pill mt-auto fw-bold">Apply Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card offer-card h-100 p-4">
+                        <div class="mb-3 d-flex justify-content-between align-items-center">
+                            <span class="badge bg-dark rounded-pill"><i class="fa fa-instagram"></i> Carousel</span>
+                            <span class="text-muted small"><i class="fa fa-code text-primary"></i> Tech Niche</span>
+                        </div>
+                        <h5 class="fw-bold">Market Analysis API Tool</h5>
+                        <h4 class="text-success fw-bold mb-3">$400 Flat</h4>
+                        <p class="text-muted small mb-4">Seeking web developers/tech influencers to create a 5-slide educational carousel showing how to build a dashboard using our API.</p>
+                        <a href="#apply" class="btn btn-dark w-100 rounded-pill mt-auto fw-bold">Apply Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card offer-card h-100 p-4">
+                        <div class="card-ribbon bg-danger">URGENT</div>
+                        <div class="mb-3 d-flex justify-content-between align-items-center">
+                            <span class="badge bg-dark rounded-pill"><i class="fa fa-instagram"></i> Story + Link</span>
+                            <span class="text-muted small"><i class="fa fa-line-chart text-success"></i> Finance</span>
+                        </div>
+                        <h5 class="fw-bold">Forex Trading Signal Bot</h5>
+                        <h4 class="text-success fw-bold mb-3">$250 + 20% RevShare</h4>
+                        <p class="text-muted small mb-4">Post a 24-hour story showing successful live trades from our Binance/Quotex integrated bot, with a swipe-up link to sign up.</p>
+                        <a href="#apply" class="btn btn-dark w-100 rounded-pill mt-auto fw-bold">Apply Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card offer-card h-100 p-4">
+                        <div class="mb-3 d-flex justify-content-between align-items-center">
+                            <span class="badge bg-dark rounded-pill"><i class="fa fa-instagram"></i> Aesthetic Reel</span>
+                            <span class="text-muted small"><i class="fa fa-globe text-info"></i> Culture</span>
+                        </div>
+                        <h5 class="fw-bold">Authentic Indian Chai Brand</h5>
+                        <h4 class="text-success fw-bold mb-3">$300 + Free Box</h4>
+                        <p class="text-muted small mb-4">Lifestyle creators needed! Record a high-quality, relaxing morning routine Reel brewing our premium imported Assam and Darjeeling blends.</p>
+                        <a href="#apply" class="btn btn-dark w-100 rounded-pill mt-auto fw-bold">Apply Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card offer-card h-100 p-4">
+                        <div class="mb-3 d-flex justify-content-between align-items-center">
+                            <span class="badge bg-dark rounded-pill"><i class="fa fa-instagram"></i> Story Post</span>
+                            <span class="text-muted small"><i class="fa fa-gamepad text-danger"></i> Gaming</span>
+                        </div>
+                        <h5 class="fw-bold">Mobile Quiz App Install</h5>
+                        <h4 class="text-success fw-bold mb-3">$5 Per Install (CPA)</h4>
+                        <p class="text-muted small mb-4">Get paid directly for your conversion power. Post a quick story playing our new trivia app. Uncapped earning potential.</p>
+                        <a href="#apply" class="btn btn-dark w-100 rounded-pill mt-auto fw-bold">Apply Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card offer-card h-100 p-4 border border-danger">
+                        <div class="mb-3 d-flex justify-content-between align-items-center">
+                            <span class="badge ig-gradient-bg rounded-pill"><i class="fa fa-instagram"></i> Long-term Brand Ambassador</span>
+                            <span class="text-muted small"><i class="fa fa-star text-warning"></i> Any Niche</span>
+                        </div>
+                        <h5 class="fw-bold">PromoConnect Platform</h5>
+                        <h4 class="text-success fw-bold mb-3">$1,000 / Month</h4>
+                        <p class="text-muted small mb-4">We are hiring 5 creators to become the face of our platform. Requires 4 Reels and 8 Stories per month promoting our tool to other influencers.</p>
+                        <a href="#apply" class="btn text-white w-100 rounded-pill mt-auto fw-bold ig-gradient-bg">Apply for Ambassadorship</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-5 bg-white">
+        <div class="container py-4">
+            <h2 class="text-center fw-bold mb-5">Frequently Asked Questions</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion accordion-flush" id="faqAccordion">
+                        <div class="accordion-item border mb-3 rounded-3 overflow-hidden">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    How long does it take to get paid?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Once the brand approves your live post link, payments are processed directly to your bank account, PayPal, or Crypto wallet within 24 to 48 hours.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border mb-3 rounded-3 overflow-hidden">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    Is there a minimum follower requirement?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    While some exclusive campaigns require 50k+ followers, we have plenty of micro-influencer opportunities starting for accounts with as few as 2,500 highly engaged followers.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border mb-3 rounded-3 overflow-hidden">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Can I negotiate the rates?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Yes! While many campaigns have a set budget (Flat Rate), creators with extremely high engagement rates can propose counter-offers during the application phase.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="apply" class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+                <div class="row g-0">
+                    <div class="col-lg-5 p-5 ig-gradient-bg text-white d-flex flex-column justify-content-center">
+                        <h2 class="fw-bold mb-4">Ready to start earning?</h2>
+                        <p class="mb-4">Create your creator profile in under 2 minutes. We'll automatically verify your engagement metrics and match you with brands.</p>
+                        <ul class="list-unstyled mb-5">
+                            <li class="mb-3"><i class="fa fa-check-circle me-2"></i> Free forever for creators</li>
+                            <li class="mb-3"><i class="fa fa-check-circle me-2"></i> Secure, escrowed payments</li>
+                            <li class="mb-3"><i class="fa fa-check-circle me-2"></i> Direct messaging with brands</li>
+                        </ul>
+                        <div class="mt-auto">
+                            <p class="small opacity-75 mb-0">Trusted by over 10,000+ creators globally.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-7 p-5 bg-white">
+                        <h4 class="fw-bold mb-4">Creator Application</h4>
+                        
+                        <div id="successAlert" class="alert alert-success d-none mb-4" role="alert">
+                            <i class="fa fa-check-circle me-2"></i> Application submitted! Check your email soon.
+                        </div>
+
+                        <form id="creatorForm">
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <label class="form-label text-muted small fw-bold">First Name</label>
+                                    <input type="text" class="form-control form-control-lg bg-light border-0" required>
+                                </div>
+                                <div class="col-md-6 mt-3 mt-md-0">
+                                    <label class="form-label text-muted small fw-bold">Email Address</label>
+                                    <input type="email" class="form-control form-control-lg bg-light border-0" required>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="form-label text-muted small fw-bold">Instagram Handle (Without @)</label>
+                                <div class="input-group input-group-lg">
+                                    <span class="input-group-text bg-light border-0 text-muted">@</span>
+                                    <input type="text" class="form-control bg-light border-0" required>
+                                </div>
+                            </div>
+
+                            <div class="row mb-4">
+                                <div class="col-md-6">
+                                    <label class="form-label text-muted small fw-bold">Primary Niche</label>
+                                    <select class="form-select form-select-lg bg-light border-0" required>
+                                        <option value="" selected disabled>Select...</option>
+                                        <option>Crypto / Finance / Trading</option>
+                                        <option>Tech / Software / Web Dev</option>
+                                        <option>Lifestyle / Culture / Travel</option>
+                                        <option>Gaming / Esports</option>
+                                        <option>Fashion / Beauty</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6 mt-3 mt-md-0">
+                                    <label class="form-label text-muted small fw-bold">Avg. Reel Views</label>
+                                    <input type="number" class="form-control form-control-lg bg-light border-0" placeholder="e.g. 10000" required>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-dark btn-lg w-100 rounded-pill fw-bold shadow">
+                                Create Account <i class="fa fa-arrow-right ms-2"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-modern text-center text-md-start">
+        <div class="container">
+            <div class="row g-5 mb-5">
+                <div class="col-lg-4">
+                    <h4 class="text-white fw-bold mb-3"><i class="fa fa-instagram text-danger"></i> PromoConnect Pro</h4>
+                    <p class="mb-4 pe-md-5">The ultimate marketplace connecting premium Instagram creators with high-budget brands across tech, finance, lifestyle, and beyond.</p>
+                    <div class="d-flex justify-content-center justify-content-md-start gap-3">
+                        <a href="#" class="btn btn-outline-secondary rounded-circle" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;"><i class="fa fa-twitter"></i></a>
+                        <a href="#" class="btn btn-outline-secondary rounded-circle" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;"><i class="fa fa-linkedin"></i></a>
+                        <a href="#" class="btn btn-outline-secondary rounded-circle" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;"><i class="fa fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h5>Platform</h5>
+                    <a href="#offers" class="footer-link">Browse Campaigns</a>
+                    <a href="#niches" class="footer-link">Categories</a>
+                    <a href="#" class="footer-link">Creator Dashboard</a>
+                    <a href="#" class="footer-link">Brand Login</a>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h5>Resources</h5>
+                    <a href="#faq" class="footer-link">Help & FAQ</a>
+                    <a href="#" class="footer-link">Pricing (Brands)</a>
+                    <a href="#" class="footer-link">Creator Guidelines</a>
+                    <a href="#" class="footer-link">API Documentation</a>
+                </div>
+                <div class="col-lg-4">
+                    <h5>Newsletter</h5>
+                    <p>Get the highest paying campaign alerts sent directly to your inbox weekly.</p>
+                    <div class="input-group">
+                        <input type="text" class="form-control bg-dark border-secondary text-white" placeholder="Email address">
+                        <button class="btn btn-danger" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-top border-secondary pt-4 mt-4 d-flex flex-column flex-md-row justify-content-between align-items-center">
+                <p class="mb-0">&copy; 2026 PromoConnect Inc. All rights reserved.</p>
+                <div class="mt-3 mt-md-0">
+                    <a href="#" class="footer-link d-inline me-3">Privacy Policy</a>
+                    <a href="#" class="footer-link d-inline">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        document.getElementById('creatorForm').addEventListener('submit', function(e) {
+            e.preventDefault(); 
+            const alertBox = document.getElementById('successAlert');
+            alertBox.classList.remove('d-none');
+            this.reset();
+            setTimeout(() => { alertBox.classList.add('d-none'); }, 5000);
+        });
+    </script>
+</body>
+</html>
